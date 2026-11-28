@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://example.com/</loc></url>
-  <url><loc>https://example.com/books.html</loc></url>
-  <url><loc>https://example.com/authors.html</loc></url>
-  <url><loc>https://example.com/journal.html</loc></url>
-  <url><loc>https://example.com/about.html</loc></url>
-  <url><loc>https://example.com/contact.html</loc></url>
+  <url><loc>https://saadapublish.com/</loc></url>
+  <url><loc>https://saadapublish.com/books.html</loc></url>
+  <url><loc>https://saadapublish.com/authors.html</loc></url>
+  <url><loc>https://saadapublish.com/journal.html</loc></url>
+  <url><loc>https://saadapublish.com/about.html</loc></url>
+  <url><loc>https://saadapublish.com/contact.html</loc></url>
 </urlset>
